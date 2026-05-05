@@ -1,0 +1,7 @@
+pyproject.toml
+mcp_grpc/__init__.py
+mcp_grpc.egg-info/PKG-INFO
+mcp_grpc.egg-info/SOURCES.txt
+mcp_grpc.egg-info/dependency_links.txt
+mcp_grpc.egg-info/requires.txt
+mcp_grpc.egg-info/top_level.txt

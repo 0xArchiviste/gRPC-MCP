@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: mcp-grpc
+Version: 0.1.0
+Summary: Python reference client/server for MCP gRPC transport extension
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: grpcio>=1.76.0
+Requires-Dist: protobuf>=5.29.0
+Requires-Dist: mcp>=1.19.0
+Requires-Dist: PyJWT>=2.10.0
+Requires-Dist: httpx>=0.28.0
+Provides-Extra: dev
+Requires-Dist: grpcio-tools>=1.76.0; extra == "dev"
+Requires-Dist: pytest>=8.4.0; extra == "dev"
+Requires-Dist: pytest-asyncio>=1.1.0; extra == "dev"

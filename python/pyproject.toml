@@ -1,0 +1,31 @@
+[project]
+name = "mcp-grpc"
+version = "0.1.0"
+description = "Python reference client/server for MCP gRPC transport extension"
+readme = "../README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "grpcio>=1.76.0",
+  "protobuf>=5.29.0",
+  "mcp>=1.19.0",
+  "PyJWT>=2.10.0",
+  "httpx>=0.28.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "grpcio-tools>=1.76.0",
+  "pytest>=8.4.0",
+  "pytest-asyncio>=1.1.0",
+]
+
+[build-system]
+requires = ["setuptools>=80.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["mcp_grpc"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+asyncio_mode = "auto"
